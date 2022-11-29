@@ -51,7 +51,7 @@ npx react-native-asset
  
 ## Digging Deeper
 
-Check out the [documentation website](https://github.com/abhi3691/react-native-atom-template/) to learn more about the template.
+Check out the [documentation website](https://github.com/abhi3691/react-native-atom-template/wiki/Home/) to learn more about the template.
 
 
 
